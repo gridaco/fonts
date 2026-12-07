@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-16T15:29:22.384779+00:00",
-  "vendor_google_sha": "7af0d90b4d532ffa4b041937b560c6df4e7b1e95",
+  "generated_at": "2026-12-07T18:59:03.956846+00:00",
+  "vendor_google_sha": "4662aa00aa3cbe69de11428b65ead922c2ab9683",
   "counts": {
     "families_in_api": 1970,
-    "families_in_metadata": 1954,
-    "broken": 129,
-    "missing_from_metadata": 16,
-    "pre_validate_invalid": 113,
+    "families_in_metadata": 1953,
+    "broken": 131,
+    "missing_from_metadata": 17,
+    "pre_validate_invalid": 115,
     "svg_render_failed": 1
   },
   "broken": [
@@ -228,6 +228,28 @@
         "pre-validate"
       ],
       "folder": "bungeecolor"
+    },
+    {
+      "family": "Cal Sans",
+      "reasons": [
+        "missing_from_metadata",
+        "pre_validate:Variant italic not found in API for CalSans-Italic[GEOM,SHRP,opsz,wght].ttf"
+      ],
+      "sources": [
+        "map",
+        "pre-validate"
+      ],
+      "folder": "calsans"
+    },
+    {
+      "family": "Cal Sans Text UI",
+      "reasons": [
+        "pre_validate:Family not found in webfonts.json"
+      ],
+      "sources": [
+        "pre-validate"
+      ],
+      "folder": "calsanstextui"
     },
     {
       "family": "Creepster Caps",
